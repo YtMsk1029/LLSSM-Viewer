@@ -221,3 +221,22 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Agent
+.claude/
+.steering/
+.work/
+/CLAUDE.md
+/AGENTS.md
+
+# Additional virtual environments
+.venv-*/
+
+# Local environment settings
+.env.*
+!.env.example
+
+# OS-generated files
+.DS_Store
+Thumbs.db
+Desktop.ini
